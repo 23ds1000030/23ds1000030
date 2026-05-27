@@ -97,10 +97,6 @@ Collaborated with Shriram Medical Agency to analyze inventory data using SQL and
 
 ---
 
-## 📊 GitHub Stats
-
-![Gufran's GitHub Stats](https://github-readme-stats.vercel.app/api?username=23ds1000030&show_icons=true&theme=default&hide_border=true)
-
 ---
 
 ## 📬 Connect with Me
